@@ -1,14 +1,14 @@
 {
   "mod": "network_topology",
   "status": "passing",
-  "last_checked": "2026-12-27",
+  "last_checked": "2026-12-28",
   "pve_mods_version": "2.3.2+daily.a71bf9b",
-  "run_url": "https://github.com/DanilenkA/PVE-mods/actions/runs/52114699423",
+  "run_url": "https://github.com/DanilenkA/PVE-mods/actions/runs/52339487465",
   "last_passing": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "packages": {
       "pve-manager": "9.3.1"
     },
-    "run_url": "https://github.com/DanilenkA/PVE-mods/actions/runs/52114699423"
+    "run_url": "https://github.com/DanilenkA/PVE-mods/actions/runs/52339487465"
   }
 }
